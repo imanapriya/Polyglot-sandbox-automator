@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: containers/api/Dockerfile
+    ports:
+      - "3000:3000"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - sandbox_temp:/app/temp
+    environment:
+      - REDIS_URL=redis://redis:6379
+      - PORT=3000
+      - TEMP_VOLUME_NAME=polyglot_sandbox_temp
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:alpine
+    ports:
+      - "6379:6379"
+
+volumes:
+  sandbox_temp:
+    name: polyglot_sandbox_temp

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github Actions CI/CD</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #171828; /* very dark indigo/blue */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: #ffffff;
+            text-align: center;
+        }
+
+        h1 {
+            color: #ec2581; /* bright pink/magenta */
+            font-size: 3.5rem;
+            margin-bottom: 2rem;
+            font-weight: 800;
+        }
+
+        p {
+            font-size: 1.25rem;
+            margin: 0.75rem 0;
+            font-weight: 400;
+        }
+
+        .btn-container {
+            margin-top: 2.5rem;
+        }
+
+        .button {
+            background-color: #ec2581;
+            color: white;
+            padding: 0.8rem 2.5rem;
+            border-radius: 9999px; /* Pill shape */
+            text-decoration: none;
+            font-size: 1.25rem;
+            font-weight: 500;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.2s;
+            display: inline-block;
+        }
+
+        .button:hover {
+            transform: scale(1.05);
+            background-color: #d11e72;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello from Github Actions!</h1>
+    <p>This site is automatically deployed using CI/CD</p>
+    <p>No FTP. No Manual Upload. Just a git push</p>
+    
+    <div class="btn-container">
+        <button class="button">Deployed Via Github Actions.</button>
+    </div>
+</body>
+</html>
