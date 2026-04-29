@@ -57,3 +57,4 @@ To add `Go` or `C++`, you just need to:
 1. Create a `containers/go/Dockerfile` that builds and compiles code.
 2. Build the new container image `docker build -t sandbox-go -f ...` (or add it to `manage.sh`).
 3. Add `'go'` to the `['python', 'nodejs']` validation array inside `src/index.ts`.
+### Thank You
